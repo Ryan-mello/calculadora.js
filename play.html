@@ -1,0 +1,41 @@
+<!-- play.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calc">
+    <input type="text" id="visor" readonly>
+
+    <div class="botoes">
+        <button onclick="f('7')">7</button>
+        <button onclick="f('8')">8</button>
+        <button onclick="f('9')">9</button>
+        <button onclick="f('/', evitarDuplicado)">/</button>
+
+        <button onclick="f('4')">4</button>
+        <button onclick="f('5')">5</button>
+        <button onclick="f('6')">6</button>
+        <button onclick="f('*', evitarDuplicado)">*</button>
+
+        <button onclick="f('1')">1</button>
+        <button onclick="f('2')">2</button>
+        <button onclick="f('3')">3</button>
+        <button onclick="f('-', evitarDuplicado)">-</button>
+
+        <button onclick="f('0')">0</button>
+        <button onclick="c()">C</button>
+        <button onclick="f('+', evitarDuplicado)">+</button>
+
+        <button class="btn-igual" onclick="r()">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
